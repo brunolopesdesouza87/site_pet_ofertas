@@ -1,0 +1,12 @@
+{
+  "name": "pet-ofertas-site",
+  "version": "1.0.0",
+  "description": "PetOfertas - Site de produtos pet com integração Mercado Livre",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
